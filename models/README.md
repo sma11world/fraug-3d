@@ -7,6 +7,7 @@ make for one works on the others with small changes to the poses.
 |---|---|---|
 | <img src="../images/clay.png" width="200" alt="Clay fraug waving"> | [**fraug-clay**](../README.md) | The slim one. His files are on the main page |
 | <img src="fraug-chubby/fraug-chubby.png" width="200" alt="Chubby fraug waving"> | [**fraug-chubby**](fraug-chubby) | The same head on a round, pear-shaped body, with thicker legs and chunkier fingers. Matte, handmade clay |
+| <img src="fraug-wormhole/fraug-wormhole.png" width="200" alt="Wormhole fraug waving"> | [**fraug-wormhole**](fraug-wormhole) | The tall one. Long legs, big wide-set eyes, a low belly and a brighter green. Handmade clay |
 
 Each folder has a `.blend` for Blender with the full rig, and a `.glb` and `.fbx` with a 52-bone
 skeleton for the web and games. The handmade clay surface is only in the `.blend`; the other two have
