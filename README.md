@@ -5,7 +5,8 @@ your game.
 
 | | |
 |---|---|
-| ![fraug with his hands up](images/fraug.png) | ![fraug mid-jump](images/pose.png) |
+| ![fraug with his hands up](images/fraug.png) | ![The new fraug in gray clay: front, three-quarter, side and back](images/turnaround.png) |
+| The original fraug, in the files below | The new fraug, in gray clay (picture only) |
 
 ## Files
 
