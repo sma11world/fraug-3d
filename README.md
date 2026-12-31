@@ -22,6 +22,9 @@ your game.
 
 ![Clay fraug from the front, three-quarter, side and back](images/turnaround.png)
 
+**More fraugs:** the [`models`](models) folder has other versions of him, each with a picture and a short
+description.
+
 **The original fraug**
 
 | File | For | What's in it |
